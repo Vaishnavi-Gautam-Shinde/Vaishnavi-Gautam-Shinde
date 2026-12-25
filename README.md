@@ -3,8 +3,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 
 <p align="center">
-  <img src=""C:\Users\vibhu\OneDrive\Documents\Vaishu_New_Folder\Profile\Vaishnavi Shinde Bioinformatics Banner.png"
-"C:\Users\vibhu\OneDrive\Documents\Vaishu_New_Folder\Profile\Bioinformatics and AI Researcher Banner.png"" width="100%" alt="Vaishnavi Shinde - Bioinformatics & Data Science Researcher">
+  <img src=""Vaishnavi Shinde Bioinformatics Banner.png" " width="100%" alt="Vaishnavi Shinde - Bioinformatics & Data Science Researcher">
 </p>
 
 
